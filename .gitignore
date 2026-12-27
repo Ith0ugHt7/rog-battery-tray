@@ -1,0 +1,12 @@
+# Scratch material: probe logs, downloaded SDK installers, node_modules
+work/
+
+# Build outputs (regenerate with the build.ps1 / package.ps1 scripts)
+src/RogBatteryTray/dist/
+src/RogBatteryTray/*.exe
+tools/**/*.exe
+tools/**/*.dll
+
+# IDE / tooling
+.vs/
+*.user
